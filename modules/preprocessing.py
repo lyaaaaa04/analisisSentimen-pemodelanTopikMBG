@@ -41,7 +41,7 @@ def normalization(text):
     return fixed_text
 
 def tokenizingText(text):
-    text = word_tokenize(text)
+    text = word_tokenize(text, preserve_line=True)
     return text
 
 def stopwordRemoval(text):
