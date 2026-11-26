@@ -44,6 +44,7 @@ def tokenizingText(text):
     text = word_tokenize(text, preserve_line=True)
     return text
 
+nltk.download('stopwords', quiet=True)
 def stopwordRemoval(text):
     listStopwords = set(stopwords.words('indonesian'))
     filtered = []
