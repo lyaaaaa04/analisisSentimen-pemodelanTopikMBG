@@ -18,7 +18,7 @@ sys.modules["naive_bayes"] = naive_bayes
 
 # Pengaturan halaman
 st.set_page_config(
-    page_title="Sistem Analisis Sentimen dan Pemodelan Topik MBG",
+    page_title="Sistem Analisis Sentimen dan Klasifikasi Topik MBG",
     page_icon="🍱",
     layout="wide"
 )
@@ -50,7 +50,7 @@ with st.sidebar:
     st.markdown("""
     <div style="padding: 12px 0 22px 0;">
         <div style="font-size: 30px; font-weight: 750; line-height: 1.4;">
-            🍱 Sistem Analisis Sentimen dan Pemodelan Topik MBG
+            🍱 Sistem Analisis Sentimen dan Klasifikasi Topik MBG
         </div>
         <div style="font-size: 16px;
                     letter-spacing: 1px; margin-top: 8px;">
@@ -196,7 +196,7 @@ if halaman == "Dashboard":
             Memahami Persepsi Masyarakat terhadap Program MBG
         </div>
         <div class="hero-text">
-            Sistem Analisis Sentimen dan Pemodelan Topik MBG digunakan
+            Sistem Analisis Sentimen dan Klasifikasi Topik MBG digunakan
             untuk menganalisis komentar masyarakat melalui klasifikasi
             sentimen dan topik. Hasil analisis memberikan gambaran awal
             mengenai tanggapan, isu, dan perhatian publik terhadap
@@ -700,7 +700,7 @@ st.markdown("""
 <div style="text-align:center; padding:20px 0; color:#888888;
             border-top:1px solid rgba(128,128,128,0.25);
             margin-top:40px; font-size:12px;">
-    🍱 <b>Sistem Analisis Sentimen dan Pemodelan Topik MBG</b><br>
+    🍱 <b>Sistem Analisis Sentimen dan Klasifikasi Topik MBG</b><br>
     Dikembangkan sebagai bagian dari penelitian tugas akhir<br>
     Ni Putu Alya Noviyanti - 2308561064
 </div>
