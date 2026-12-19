@@ -32,8 +32,8 @@ ARTIFACT_DIR = BASE_DIR / "artifacts"
 def muat_model():
     model_sentimen = joblib.load(ARTIFACT_DIR / "sentiment_model.pkl")
     tfidf_sentimen = joblib.load(ARTIFACT_DIR / "sentiment_tfidf.pkl")
-    model_topik = joblib.load(ARTIFACT_DIR / "topic_model.pkl")
-    tfidf_topik = joblib.load(ARTIFACT_DIR / "topic_tfidf.pkl")
+    model_topik = joblib.load(ARTIFACT_DIR / "topic_model_tanpa_smote.pkl")
+    tfidf_topik = joblib.load(ARTIFACT_DIR / "topic_tfidf_tanpa_smote.pkl")
 
     return model_sentimen, tfidf_sentimen, model_topik, tfidf_topik
 
